@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Palet utama EcoHabit -->
+    <color name="eco_primary">#4F9D69</color>
+    <color name="eco_primary_dark">#1F5D42</color>
+    <color name="eco_primary_light">#DDEEDC</color>
+    <color name="eco_primary_soft">#EEF6EC</color>
+    <color name="eco_accent">#F4B740</color>
+    <color name="eco_accent_soft">#FFF1D6</color>
+
+    <color name="eco_background">#FFF9ED</color>
+    <color name="eco_surface">#FFFFFF</color>
+    <color name="eco_outline">#E3ECE3</color>
+
+    <color name="eco_text">#1D3328</color>
+    <color name="eco_text_secondary">#66756C</color>
+    <color name="eco_text_hint">#9AA59E</color>
+
+    <color name="eco_danger">#D9534F</color>
+    <color name="eco_danger_soft">#FDE7E6</color>
+
+    <!-- Warna kategori -->
+    <color name="cat_sampah">#C8E4CC</color>
+    <color name="cat_energi">#F9DFB4</color>
+    <color name="cat_air">#C5E4F1</color>
+    <color name="cat_transportasi">#DFD1F0</color>
+    <color name="cat_hijau">#D1E5BB</color>
+
+    <!-- Navigasi bawah -->
+    <color name="eco_nav_active">#1F5D42</color>
+    <color name="eco_nav_inactive">#9AA59E</color>
+
+    <!-- Tutorial -->
+    <color name="tutorial_bg">#FFF9ED</color>
+    <color name="tutorial_green">#DDEEDC</color>
+    <color name="tutorial_dark">#1F5D42</color>
+    <color name="tutorial_primary">#4F9D69</color>
+    <color name="tutorial_text">#66756C</color>
+    <color name="tutorial_dot">#B9DDB5</color>
+
+</resources>

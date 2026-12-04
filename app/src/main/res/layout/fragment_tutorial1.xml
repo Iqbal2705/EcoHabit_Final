@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tutorial_bg"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingStart="28dp"
+    android:paddingTop="24dp"
+    android:paddingEnd="28dp"
+    android:paddingBottom="16dp">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Ilustrasi dalam lingkaran lembut -->
+    <TextView
+        android:id="@+id/txtIllustration"
+        android:layout_width="170dp"
+        android:layout_height="170dp"
+        android:background="@drawable/bg_icon_circle"
+        android:backgroundTint="@color/tutorial_green"
+        android:gravity="center"
+        android:text="🌱"
+        android:textSize="78sp" />
+
+    <!-- Judul -->
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:fontFamily="@font/poppins"
+        android:gravity="center"
+        android:text="Selamat Datang di EcoHabit!"
+        android:textColor="@color/tutorial_dark"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Garis aksen kecil -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_challenge_tip"
+        android:backgroundTint="@color/tutorial_primary" />
+
+    <!-- Deskripsi -->
+    <TextView
+        android:id="@+id/txtDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/poppins"
+        android:gravity="center"
+        android:lineSpacingExtra="6dp"
+        android:text="Mulai perjalananmu untuk membangun kebiasaan ramah lingkungan."
+        android:textColor="@color/tutorial_text"
+        android:textSize="13sp" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Tombol -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSkip"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="0dp"
+            android:layout_height="54dp"
+            android:layout_weight="1"
+            android:fontFamily="@font/poppins"
+            android:text="Lewati"
+            android:textAllCaps="false"
+            android:textColor="@color/tutorial_text"
+            android:textSize="13sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNext"
+            android:layout_width="0dp"
+            android:layout_height="54dp"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1.4"
+            android:backgroundTint="@color/tutorial_dark"
+            android:fontFamily="@font/poppins"
+            android:text="Lanjut"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:cornerRadius="27dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
