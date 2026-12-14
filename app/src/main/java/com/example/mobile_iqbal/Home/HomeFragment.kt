@@ -20,6 +20,7 @@ import com.example.mobile_iqbal.R
 import com.example.mobile_iqbal.databinding.FragmentHomeBinding
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.example.mobile_iqbal.EcoJournal.EcoJournalActivity
+import com.example.mobile_iqbal.ReminderReceiver
 
 class HomeFragment : Fragment() {
 
@@ -282,6 +283,8 @@ class HomeFragment : Fragment() {
                     .remove("isLogin")
                     .remove("username")
                     .apply()
+
+                ReminderReceiver.batalkan(requireContext())
 
                 val intent = Intent(
                     requireContext(),

@@ -10,16 +10,31 @@ import com.example.mobile_iqbal.Activity.ActivityFragment
 import com.example.mobile_iqbal.Statistic.StatisticFragment
 import com.example.mobile_iqbal.Challenge.ChallengeFragment
 import com.example.mobile_iqbal.Profile.ProfileFragment
+import android.Manifest
+import android.content.pm.PackageManager
+import android.os.Build
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
 
 class BaseActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityBaseBinding
+
+    // Peminta izin notifikasi (Android 13 ke atas)
+    private val izinNotifikasi =
+        registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
         binding = ActivityBaseBinding.inflate(layoutInflater)
         setContentView(binding.root)
+
+        // Pengingat harian otomatis (tanpa mengatur jam manual)
+        mintaIzinNotifikasi()
+        ReminderReceiver.jadwalkan(this)
+        sendBroadcast(android.content.Intent(this, ReminderReceiver::class.java))   // HAPUS setelah uji
+
 
         if (savedInstanceState == null) {
             replaceFragment(HomeFragment(), TAG_HOME)
@@ -59,6 +74,18 @@ class BaseActivity : AppCompatActivity() {
 
         // Menekan menu yang sedang aktif tidak memuat ulang halaman
         binding.bottomNavView.setOnItemReselectedListener { }
+    }
+
+    // Android 13 ke atas wajib meminta izin notifikasi
+    private fun mintaIzinNotifikasi() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            ContextCompat.checkSelfPermission(
+                this,
+                Manifest.permission.POST_NOTIFICATIONS
+            ) != PackageManager.PERMISSION_GRANTED
+        ) {
+            izinNotifikasi.launch(Manifest.permission.POST_NOTIFICATIONS)
+        }
     }
 
     fun bukaHome() {
